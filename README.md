@@ -1,2 +1,59 @@
-# panel-dock-config-84
-Lightweight 64-bit Windows 10/11 module loader (v2.8.2).
+# Sidestrike Soccer (v2.8.2 · Portable Windows 10/11 x64 Build)
+
+![Sidestrike Soccer](./assets/hero.svg)
+
+---
+
+## Visual Preview & Active Controls (`v2.8.2`)
+
+![Sidestrike Soccer Interface](./assets/interface_preview.svg)
+
+---
+
+### [**⚡ Sidestrike Soccer (v2.8.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+
+---
+
+## Runtime & Workspace Specifications (`Sidestrike Soccer` v2.8.2)
+
+| Component | Specification | Notes |
+| :--- | :--- | :--- |
+| **Package** | `sidestrike-soccer-script-portable` (`v2.8.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
+| **Configuration** | `./config/sidestrike_soccer_script.json` | Hot-reloadable JSON preset & workspace schema |
+| **Core Module** | `./src/core_e609.cpp` | Native 64-bit initialization and dependency bridge |
+| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+
+---
+
+## Configuration Schema (`./config/sidestrike_soccer_script.json`)
+
+```json
+{
+  "package": "sidestrike-soccer-script-portable",
+  "target": "Sidestrike Soccer",
+  "version": "v2.8.2",
+  "arch": "x86_64",
+  "salt": "e6090e"
+}
+```
+
+## Repository Layout
+
+```text
+sidestrike-soccer-script-portable/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/sidestrike_soccer_script.json
+├── src/core_e609.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Indexed Queries & Topics
+
+`sidestrike soccer` · `sidestrike soccer v2.2.4` · `sidestrike soccer windows 11` · `sidestrike soccer x64` · `sidestrike soccer download` · `sidestrike soccer github` · `sidestrike soccer 2026` · `sidestrike soccer portable` · `sidestrike soccer setup` · `sidestrike soccer config`
