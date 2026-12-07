@@ -1,0 +1,7 @@
+{
+  "package": "sidestrike-soccer-script-portable",
+  "target": "Sidestrike Soccer",
+  "version": "v2.8.2",
+  "arch": "x86_64",
+  "salt": "e6090e"
+}
